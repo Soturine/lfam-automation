@@ -1,0 +1,22 @@
+# Adaptive engineering and evaluation review — lfam-automation
+
+2026-12-15 | Documentary review / PROPOSED / tests NOT_RUN. Scope: README and available quality guidance, open PR metadata, not full source/runtime audit.
+
+## Observed baseline
+README: automação acadêmica com PLC virtual CODESYS, ladder, SCADA e OPC UA; sem máquina física comprovada.
+
+## Method selection and rationale
+Engenharia de sistemas, V&V orientada a risco, state-model e contratos para PLC/SCADA; simulação virtual e HIL como níveis distintos. BDD para fluxo de operador e propriedades para invariantes.
+
+## Candidate qualification scenarios
+SCADA envia pedido, confirmação exige estado/ACK do PLC. Testar estado inválido, perda de conexão, intertravamento e recuperação em simulação autorizada; interface verde não prova execução física.
+
+## Boundaries and next evidence
+Não operar PLC/máquina real, alterar intertravamentos ou declarar segurança certificada. Revisar normas e requisitos vigentes se houver aplicação industrial, com especialista responsável.
+
+## Adaptive lifecycle decision
+Before material changes inspect actual code, requirements, tests, decisions and risk. Compare current approach, alternatives (including new ones), hybrid and simplification/no change. Research current primary sources when material; record date/version, evidence, fit, cost and limits. No fixed registry, mandatory TDD or indiscriminate removal of deterministic checks. Audit capability versus essential contract; accept alternate valid solutions; preserve approved criteria/frozen regressions, test benign and negative controls, distinguish actual evidence from mock, qualify the grader. Reassess when evidence changes. Use smallest sufficient process; no new dependencies or universal gate. All scenarios NOT_RUN.
+
+## Research leads (recheck at adoption)
+- https://standards.ieee.org/ieee/29119-4/7500/
+- https://csrc.nist.gov/Projects/ssdf
