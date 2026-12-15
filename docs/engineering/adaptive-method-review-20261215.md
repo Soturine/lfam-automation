@@ -20,3 +20,7 @@ Before material changes inspect actual code, requirements, tests, decisions and 
 ## Research leads (recheck at adoption)
 - https://standards.ieee.org/ieee/29119-4/7500/
 - https://csrc.nist.gov/Projects/ssdf
+
+## Worked controls and integration qualification (NOT_RUN)
+
+Locate actual CODESYS project, I/O map, PLC state logic and HMI confirmation contract before deciding on changes. For a synthetic isolated test, issue a permitted command and independently observe commanded state versus PLC feedback; simulate a missing acknowledgement and communication loss without energizing equipment. A displayed confirmation must not be taken as physical movement; verify that existing documented interlocks and safe-state requirements are preserved. Alternate ladder structure may pass if timing/state and interlocks remain equivalent. Separate static review, PLC simulation, authorized HIL and actual machine commissioning; none substitutes for a safety validation. Record project/runtime version, I/O fixture, state trace, expected versus observed result and limitations. Do not alter real PLC, bypass interlocks or certify machine safety. [NASA V&V](https://www.nasa.gov/reference/5-0-product-realization/).
